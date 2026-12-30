@@ -1,7 +1,7 @@
 {
-  "week": "2026-W51",
+  "week": "2026-W53",
   "city": "riyadh",
-  "updated": "2026-12-16",
+  "updated": "2026-12-30",
   "plan_stores": [
     "panda",
     "tamimi"
@@ -13,14 +13,14 @@
       "name": "بنده",
       "source": "متجر بنده الإلكتروني (كل الأقسام)",
       "source_url": "https://panda.sa/ar",
-      "checked": "2026-12-16"
+      "checked": "2026-12-30"
     },
     "tamimi": {
       "prefix": "tm",
       "name": "التميمي",
       "source": "متجر التميمي الإلكتروني: العروض الأسبوعية والخضار والفواكه",
       "source_url": "https://www.tamimimarkets.com/tag/Weekly%20Offers",
-      "checked": "2026-12-16"
+      "checked": "2026-12-30"
     }
   },
   "corrections": {},
